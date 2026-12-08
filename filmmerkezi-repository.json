@@ -3,7 +3,7 @@
   "id": "ek-siteler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyYG5obji+21yGkbQwga36SrUkErnK3r3hPH1Lk7jDq7eYj+eG7mu0501X46V3Qa2mU4XOQhCS2/78d4f9W6zT0QnMD/D9uaFhCvuYF5rqBVnst015EfeB5w6mBW8f2CMyWf7xoMp6uv62F58dMrbyUPXKZyvw7v3nysRvaxoTN3jo9cxdSivGaDPOp0aPk+764sXCd2lvvIb2ZORpdI29FOT+2JaqzAWH+UJzSRXyjAxApYylaClt1v5MCLlJ/L1uE5sw7zbNVjh8Mhiyir+l7z9+zDOmMHHY95tg/fE/lG5ZM3Z03Hc80kwYYgRThMCiIeLH3FM7zXDfVBAx+FV6wIDAQAB",
-  "revision": 4,
+  "revision": 7,
   "plugins": [
     {
       "id": "r301",
@@ -40,6 +40,24 @@
       "description": "FilmDozu (filmdozu.com) HD / Türkçe Dublaj ve Altyazılı film kataloğu.",
       "manifest": "packages/p302/1.0.0/manifest.json",
       "manifestSha256": "c5d007c2ac25355b4ae0ffe1032b72ab4b483579a00cde9f96e5c9cc03c5e1a5"
+    },
+    {
+      "id": "r303",
+      "type": "resolver",
+      "name": "DonghuaStream Player",
+      "version": "1.0.0",
+      "description": "ES5 resolver for DonghuaStream (Dailymotion HLS + TR subtitles & OK.ru 4K/1080p MP4).",
+      "manifest": "packages/r303/1.0.0/manifest.json",
+      "manifestSha256": "65b8fd49676d33624869db1d83eca73e91955369af3ea5fbfaf6ab171530278f"
+    },
+    {
+      "id": "p303",
+      "type": "site",
+      "name": "DonghuaStream",
+      "version": "1.0.0",
+      "description": "ES5 site plugin for DonghuaStream (Swallowed Star & weekly 4K donghua series).",
+      "manifest": "packages/p303/1.0.0/manifest.json",
+      "manifestSha256": "31723e2ec6f43e4ae1f0a75ad62ef1d72a4c4dcedb642b210451dee92b23d7ac"
     }
   ]
 }
