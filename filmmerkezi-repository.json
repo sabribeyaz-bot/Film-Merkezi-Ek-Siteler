@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "id": "ek-siteler",
+  "name": "sabribeyaz-bot",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyYG5obji+21yGkbQwga36SrUkErnK3r3hPH1Lk7jDq7eYj+eG7mu0501X46V3Qa2mU4XOQhCS2/78d4f9W6zT0QnMD/D9uaFhCvuYF5rqBVnst015EfeB5w6mBW8f2CMyWf7xoMp6uv62F58dMrbyUPXKZyvw7v3nysRvaxoTN3jo9cxdSivGaDPOp0aPk+764sXCd2lvvIb2ZORpdI29FOT+2JaqzAWH+UJzSRXyjAxApYylaClt1v5MCLlJ/L1uE5sw7zbNVjh8Mhiyir+l7z9+zDOmMHHY95tg/fE/lG5ZM3Z03Hc80kwYYgRThMCiIeLH3FM7zXDfVBAx+FV6wIDAQAB",
+  "revision": 2,
+  "plugins": [
+    {
+      "id": "r301",
+      "type": "resolver",
+      "name": "R301 (Pilavyer)",
+      "version": "1.0.0",
+      "description": "FilmMakinesi / Pilavyer oynatıcı video ve altyazı çözücüsü.",
+      "manifest": "packages/r301/1.0.0/manifest.json",
+      "manifestSha256": "080a7f9bc3673059c33cf00f7ae3f2e0aaf794e5e01e83d2281f3a1bd0706c17"
+    },
+    {
+      "id": "p301",
+      "type": "site",
+      "name": "FilmMakinesi",
+      "version": "1.0.0",
+      "description": "FilmMakinesi (filmakinesi.biz) film ve dizi kataloğu.",
+      "manifest": "packages/p301/1.0.0/manifest.json",
+      "manifestSha256": "faa29f2604a0ee377d6448f56bf6687c60bdd84379bfea7e7227a5d83e7efd99"
+    }
+  ]
+}
