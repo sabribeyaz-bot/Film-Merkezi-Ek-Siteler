@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "e89e91e283ff89b492b0e3cff3ce1850a766e73586e0dc362bda68bacb194584",
+      "id": "r302",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p302",
+  "name": "FilmDozu",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p302",
+    "prefix": "p302:",
+    "name": "FilmDozu",
+    "base": "https://filmdozu.com"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 8013,
+      "sha256": "2129e2f31309fe1b3f507ec5a3d1335f66eb42238c4b57a336c32bf5051a53fd"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 44,
+      "sha256": "97c61dfedebcd1dd9c54e63f73fbbbf1ccb63bae2e4bedb807f08e7b9e0012ce"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "88ed1ed0017394a6d03cf07f5b6ea54aa8303bde4421378370722920474b6f68"
+    }
+  ]
+}
