@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "e89e91e283ff89b492b0e3cff3ce1850a766e73586e0dc362bda68bacb194584",
+      "id": "r303",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p303",
+  "name": "DonghuaStream",
+  "version": "1.0.2",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p303",
+    "prefix": "p303:",
+    "name": "DonghuaStream",
+    "base": "https://donghuastream.org"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 8384,
+      "sha256": "11301ce6465f736cf61ed442afdf7e41fd4501c3433d1943df9229550bbf0671"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 49,
+      "sha256": "4c86b006ca4c2bb8a9f8edada46b09a9acbcc09948fa35299add185e73d46d37"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "c8512617633d5e3a027ddc159e7c99833478edba91e1f83fc0923d98cdb16bb8"
+    }
+  ]
+}
