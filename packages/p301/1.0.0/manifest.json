@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "site",
+  "dependencies": [
+    {
+      "publisher": "e89e91e283ff89b492b0e3cff3ce1850a766e73586e0dc362bda68bacb194584",
+      "id": "r301",
+      "minVersion": "1.0.0",
+      "maxVersion": "2.0.0"
+    }
+  ],
+  "minCoreVersion": "2.1.8",
+  "id": "p301",
+  "name": "FilmMakinesi",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.1",
+  "site": {
+    "id": "p301",
+    "prefix": "p301:",
+    "name": "FilmMakinesi",
+    "base": "https://filmakinesi.biz"
+  },
+  "modules": [
+    "site.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "site.js",
+      "size": 9202,
+      "sha256": "de069cdae22161bd9e84089409083531e804f44ed9838b0ee9b5834c88aba042"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 47,
+      "sha256": "33ae0896096de57f07f54e635fe7f70eb366a074481b0a6d77613197aec32bed"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "da02cc09750be97e1744abb5c94c887e353282547c183eee3f5400c75d43d136"
+    }
+  ]
+}
