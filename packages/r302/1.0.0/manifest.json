@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": 2,
+  "type": "resolver",
+  "dependencies": [],
+  "minCoreVersion": "2.1.8",
+  "id": "r302",
+  "name": "R302 (Vidmoly / FilmDozu)",
+  "version": "1.0.0",
+  "minAppVersion": "2.0.0",
+  "modules": [
+    "resolver.js"
+  ],
+  "networkPolicy": {
+    "file": "network-policy.txt",
+    "signature": "network-policy.signature.txt"
+  },
+  "files": [
+    {
+      "path": "resolver.js",
+      "size": 3497,
+      "sha256": "33afc4e17a131a4c642b0d312e24f90f8840a5c1340d68b5220958af5dc5ebac"
+    },
+    {
+      "path": "LICENSE.txt",
+      "size": 1145,
+      "sha256": "40f60e3521ed9bd2a2a49a97431cf87dc607db9b186728d24d9dcea11000eda8"
+    },
+    {
+      "path": "network-policy.txt",
+      "size": 148,
+      "sha256": "dea6122b994096510ec481e3a773f49f676f498bd3abc1c93e87b818453d7bc1"
+    },
+    {
+      "path": "network-policy.signature.txt",
+      "size": 345,
+      "sha256": "f042229e24c5753c5a7d3d2300236940940a0a5062d5df170541e5b5febbb031"
+    }
+  ]
+}
