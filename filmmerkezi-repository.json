@@ -3,7 +3,7 @@
   "id": "ek-siteler",
   "name": "sabribeyaz-bot",
   "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAyYG5obji+21yGkbQwga36SrUkErnK3r3hPH1Lk7jDq7eYj+eG7mu0501X46V3Qa2mU4XOQhCS2/78d4f9W6zT0QnMD/D9uaFhCvuYF5rqBVnst015EfeB5w6mBW8f2CMyWf7xoMp6uv62F58dMrbyUPXKZyvw7v3nysRvaxoTN3jo9cxdSivGaDPOp0aPk+764sXCd2lvvIb2ZORpdI29FOT+2JaqzAWH+UJzSRXyjAxApYylaClt1v5MCLlJ/L1uE5sw7zbNVjh8Mhiyir+l7z9+zDOmMHHY95tg/fE/lG5ZM3Z03Hc80kwYYgRThMCiIeLH3FM7zXDfVBAx+FV6wIDAQAB",
-  "revision": 2,
+  "revision": 4,
   "plugins": [
     {
       "id": "r301",
@@ -22,6 +22,24 @@
       "description": "FilmMakinesi (filmakinesi.biz) film ve dizi kataloğu.",
       "manifest": "packages/p301/1.0.0/manifest.json",
       "manifestSha256": "faa29f2604a0ee377d6448f56bf6687c60bdd84379bfea7e7227a5d83e7efd99"
+    },
+    {
+      "id": "r302",
+      "type": "resolver",
+      "name": "R302 (Vidmoly / FilmDozu)",
+      "version": "1.0.0",
+      "description": "FilmDozu ve Vidmoly gömülü video oynatıcı çözücüsü.",
+      "manifest": "packages/r302/1.0.0/manifest.json",
+      "manifestSha256": "04019c245357df1eaa5afd985375c2ee84300158713c72e584d2f9ac02fa502f"
+    },
+    {
+      "id": "p302",
+      "type": "site",
+      "name": "FilmDozu",
+      "version": "1.0.0",
+      "description": "FilmDozu (filmdozu.com) HD / Türkçe Dublaj ve Altyazılı film kataloğu.",
+      "manifest": "packages/p302/1.0.0/manifest.json",
+      "manifestSha256": "c5d007c2ac25355b4ae0ffe1032b72ab4b483579a00cde9f96e5c9cc03c5e1a5"
     }
   ]
 }
