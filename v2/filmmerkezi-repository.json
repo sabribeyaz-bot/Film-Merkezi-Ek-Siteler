@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "id": "ek-siteler",
+  "name": "sabribeyaz-bot",
+  "publicKey": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxpkFw/i5hTGoHh83lAdTqW5/eHko7qo3VemtRgP0HzwJeYqN6K+AGhQGLeh0GBPS6cpFllLTGSiJu3N2rSx+aC6WlaJjGKi7I3/xuNHxogKSwEpFEj9rZJLv+TpRXYc/L/AQ+Zw1+KfvlZI/FRaSInuQ4o9TOQIpDl+d4u5fea8lzhcFdvfhOS/YZ4bFs5T4zbgrdOjqr9Ej+QhgwKUpm4k+np9PSczYQWceogAyqeroyEYHM0RKzYmjKpDGvi9cDT8cKwRU3gFMScpGFX4SnhwbHnL5m5JzK0ImWzekEPX9GDVIjBeFlPlXulwk0SHwIec57bfqWO65zHsmEqUkPQIDAQAB",
+  "revision": 6,
+  "plugins": [
+    {
+      "id": "r301",
+      "type": "resolver",
+      "name": "R301 (Pilavyer)",
+      "version": "1.0.1",
+      "description": "FilmMakinesi / Pilavyer oynatıcı video ve altyazı çözücüsü (pilavyerplay.top izinli).",
+      "manifest": "packages/r301/1.0.1/manifest.json",
+      "manifestSha256": "b952ed3dc01037744f0dc7f0b67fd36ae5b2d982ea95f68e7494235945d5423e",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p301",
+      "type": "site",
+      "name": "FilmMakinesi",
+      "version": "1.0.0",
+      "description": "FilmMakinesi (filmakinesi.biz) film ve dizi kataloğu.",
+      "manifest": "packages/p301/1.0.0/manifest.json",
+      "manifestSha256": "5c465f3ad57e97026be80cf3fc625594f06169daf2d177e269eb76c838142417",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "r302",
+      "type": "resolver",
+      "name": "R302 (Vidmoly / FilmDozu)",
+      "version": "1.0.0",
+      "description": "FilmDozu ve Vidmoly gömülü video oynatıcı çözücüsü.",
+      "manifest": "packages/r302/1.0.0/manifest.json",
+      "manifestSha256": "9ecfbd8b996080d4e04cf2d8c810573fdec2c5a796bca95badc3c07db54b0b6b",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p302",
+      "type": "site",
+      "name": "FilmDozu",
+      "version": "1.0.0",
+      "description": "FilmDozu (filmdozu.com) HD / Türkçe Dublaj ve Altyazılı film kataloğu.",
+      "manifest": "packages/p302/1.0.0/manifest.json",
+      "manifestSha256": "224a27d19f7cf60e208bbcc50b8c48335b73f292e9e372f7c960b701071d6809",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "r303",
+      "type": "resolver",
+      "name": "DonghuaStream Player",
+      "version": "1.0.2",
+      "description": "ES5 resolver for DonghuaStream (Dailymotion HLS + TR subtitles & OK.ru 4K/1080p MP4).",
+      "manifest": "packages/r303/1.0.2/manifest.json",
+      "manifestSha256": "e4a28400e9eacbc48c5a63d28da43c0f1d09f3580bb4daf14f8ee5c9a7639462",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    },
+    {
+      "id": "p303",
+      "type": "site",
+      "name": "DonghuaStream",
+      "version": "1.0.3",
+      "description": "ES5 site plugin for DonghuaStream (Swallowed Star & weekly 4K donghua series).",
+      "manifest": "packages/p303/1.0.3/manifest.json",
+      "manifestSha256": "dabb8896ff6f1414920e6283b87f7d4c17f7fde689b83ac28d6c8f77abe71b09",
+      "minAppVersion": "2.0.1",
+      "minCoreVersion": "2.1.8"
+    }
+  ],
+  "alternatives": []
+}
